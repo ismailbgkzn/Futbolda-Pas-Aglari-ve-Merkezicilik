@@ -1,0 +1,12 @@
+﻿player,short_name,jersey_number,position,removed_passes,pass_loss_pct,efficiency_drop_pct,density_before,density_after,density_change_pct,weak_components_after,is_fragmented,new_playmaker,tactical_impact_score
+Riyad Mahrez,R. Mahrez,26,Left Midfield,55,25.58,5.35,0.5727,0.5333,-6.88,1,False,Jeffrey Schlupp,13.6
+Danny Drinkwater,D. Drinkwater,4,Left Center Midfield,52,24.19,6.51,0.5727,0.5556,-2.99,1,False,Riyad Mahrez,13.23
+Wes Morgan,W. Morgan,5,Left Center Back,46,21.4,5.62,0.5727,0.5556,-2.99,1,False,Riyad Mahrez,11.67
+Jeffrey Schlupp,J. Schlupp,15,Left Back,44,20.47,6.74,0.5727,0.5667,-1.05,1,False,Riyad Mahrez,11.66
+Marc Albrighton,M. Albrighton,11,Right Midfield,43,20.0,0.77,0.5727,0.5556,-2.99,1,False,Riyad Mahrez,8.68
+Andrew Philip King,A. King,10,Right Center Midfield,41,19.07,0.64,0.5727,0.5556,-2.99,1,False,Danny Drinkwater,8.25
+Shinji Okazaki,S. Okazaki,20,Right Center Forward,39,18.14,-2.12,0.5727,0.5444,-4.94,1,False,Riyad Mahrez,7.75
+Jamie Vardy,J. Vardy,9,Left Center Forward,39,18.14,0.91,0.5727,0.5889,2.83,1,False,Riyad Mahrez,7.71
+Ritchie De Laet,R. De Laet,2,Right Back,30,13.95,-3.54,0.5727,0.5778,0.89,1,False,Riyad Mahrez,5.58
+Robert Huth,R. Huth,6,Right Center Back,29,13.49,-0.29,0.5727,0.6111,6.71,1,False,Riyad Mahrez,5.4
+Kasper Schmeichel,K. Schmeichel,1,Goalkeeper,12,5.58,-8.43,0.5727,0.6556,14.48,1,False,Riyad Mahrez,2.23

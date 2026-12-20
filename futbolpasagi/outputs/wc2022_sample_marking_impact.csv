@@ -1,0 +1,12 @@
+﻿player,short_name,jersey_number,position,removed_passes,pass_loss_pct,efficiency_drop_pct,density_before,density_after,density_change_pct,weak_components_after,is_fragmented,new_playmaker,tactical_impact_score
+Nicolás Hernán Otamendi,N. Otamendi,19,Left Center Back,83,27.3,13.95,0.5818,0.5667,-2.6,1,False,Rodrigo Javier De Paul,18.16
+Rodrigo Javier De Paul,R. De Paul,7,Right Center Midfield,78,25.66,10.34,0.5818,0.5556,-4.5,1,False,Nicolás Hernán Otamendi,15.88
+Enzo Fernandez,E. Fernandez,24,Center Defensive Midfield,80,26.32,4.42,0.5818,0.5222,-10.24,1,False,Rodrigo Javier De Paul,13.76
+Cristian Gabriel Romero,C. Romero,13,Right Center Back,66,21.71,5.5,0.5818,0.5889,1.22,1,False,Nicolás Hernán Otamendi,11.43
+Nicolás Alejandro Tagliafico,N. Tagliafico,3,Left Back,50,16.45,3.44,0.5818,0.6222,6.94,1,False,Rodrigo Javier De Paul,8.3
+Lionel Andrés Messi Cuccittini,L. Messi,10,Right Wing,56,18.42,0.28,0.5818,0.5667,-2.6,1,False,Nicolás Hernán Otamendi,7.77
+Ángel Fabián Di María Hernández,Á. Di María,11,Left Wing,54,17.76,-2.99,0.5818,0.5556,-4.5,1,False,Nicolás Hernán Otamendi,7.55
+Nahuel Molina Lucero,N. Lucero,26,Right Back,48,15.79,-0.86,0.5818,0.5889,1.22,1,False,Nicolás Hernán Otamendi,6.32
+Alexis Mac Allister,A. Mac Allister,20,Left Center Midfield,47,15.46,-1.34,0.5818,0.5889,1.22,1,False,Nicolás Hernán Otamendi,6.18
+Julián Álvarez,J. Álvarez,9,Center Forward,24,7.89,-9.63,0.5818,0.6111,5.04,1,False,Nicolás Hernán Otamendi,3.16
+Damián Emiliano Martínez,D. Martínez,23,Goalkeeper,22,7.24,-7.64,0.5818,0.6333,8.85,1,False,Nicolás Hernán Otamendi,2.9
